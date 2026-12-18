@@ -908,7 +908,7 @@ h3 { font-size: clamp(2rem, 4vw, 3.5rem); }
   text-align: center;
 }
 .fight-card.win  .fight-result { color: var(--gold); }
-.fight-card.loss .fight-result { color: var(--gray-1); }
+.fight-card.loss .fight-result { color: var(--gray-1); font-size: 1.15rem; line-height: 1.05; hyphens: manual; }
 
 .fight-info h4 {
   font-family: var(--font-display);
